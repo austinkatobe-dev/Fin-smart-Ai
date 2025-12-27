@@ -1,0 +1,7 @@
+{
+  "name": "FinSmart AI",
+  "description": "A next-gen AI-powered budgeting and savings assistant with smart shopping advice, household optimization, and automated financial insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
